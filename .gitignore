@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Environment & Secrets
+.env
+backend/.env
+frontend/.env
+*firebase-adminsdk*.json
+serviceAccountKey.json
+
+# Local Runtime Data
+data/
+*.db
+*.sqlite3
